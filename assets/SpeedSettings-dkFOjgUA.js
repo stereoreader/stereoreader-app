@@ -1,0 +1,1 @@
+import{_ as e,a as t}from"./stereo_eggs-QJ8YRqOr.js";import{d as s,c as a,o,a as c}from"./index-7J213mdc.js";import"./demo-ru-TAv_zbwJ.js";const _={class:"settings"},n=s({__name:"SpeedSettings",setup(r){return(p,i)=>(o(),a("div",_,[c(e)]))}}),l=t(n,[["__scopeId","data-v-6f97c1a1"]]);export{l as default};

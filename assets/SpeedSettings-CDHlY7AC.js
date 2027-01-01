@@ -1,0 +1,1 @@
+import{_ as e,a as t}from"./TrainingSettingsDialog-DO5Qgf2B.js";import{d as s,c as a,o,a as c}from"./index-BWi8_RiD.js";import"./demo-styles-Dtl0eCW-.js";const _={class:"settings"},n=s({__name:"SpeedSettings",setup(r){return(p,i)=>(o(),a("div",_,[c(e)]))}}),l=t(n,[["__scopeId","data-v-6f97c1a1"]]);export{l as default};
